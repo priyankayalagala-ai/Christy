@@ -1,1 +1,1 @@
-console.log("Python team changed frontend config");
+console.log("JS team changed frontend config");
