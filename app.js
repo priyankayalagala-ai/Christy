@@ -1,1 +1,1 @@
-console.log("JavaScript Frontend v2 with login");
+console.log("Unified frontend config");
